@@ -34,6 +34,7 @@ npx @modelcontextprotocol/inspector npx tsx src/index.ts
    - `README.md` 中的工具列表
 4. 提交前执行 `npm run typecheck && npm test && npm run build`。
 5. Pull Request 说明变更原因和验证方式。
+6. 需要发新版时，先提升 `package.json` 版本号并更新 `CHANGELOG.md`，合并到 `main` 后由 GitHub Actions 自动发布到 npm。
 
 ## 测试约定
 

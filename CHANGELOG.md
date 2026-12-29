@@ -7,3 +7,4 @@
 - 对齐官方 Python 实现的 47 个 MCP 工具。
 - 支持个人令牌与 API 账号密码两种认证方式。
 - 支持 stdio 与 Streamable HTTP。
+- 推送 `main` 分支时可通过 GitHub Actions 自动发布到 npm。

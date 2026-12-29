@@ -125,6 +125,27 @@ npx -y @ltspkg/mcp-server-tapd --mode=streamable-http --host=0.0.0.0 --port=8000
 
 ## 发布到 npm
 
+推送到 `main` 后，GitHub Actions 会自动测试并发布到 [npm registry](https://www.npmjs.com/)。如果当前 `package.json` 版本已经发布过，会跳过，避免重复发布失败。
+
+首次启用前需要完成下面任一认证方式。
+
+**方式 A：仓库 Secret（首次发布更简单）**
+
+1. 在 npm 创建 Automation Token，并确认账号有 `@ltspkg` 权限。
+2. 打开 GitHub 仓库 `Settings -> Secrets and variables -> Actions`，新增 secret：`NPM_TOKEN`。
+3. 之后每次把版本号改高并推送到 `main`，就会自动发布。
+
+**方式 B：Trusted Publishing（推荐，无需长期 token）**
+
+1. 先至少成功发布过一次，或在 npm 包设置里预先配置 Trusted Publisher。
+2. 在 npm 包页面添加 GitHub Actions trusted publisher：
+   - Organization or user: `ltspkg`
+   - Repository: `mcp-server-tapd`
+   - Workflow filename: `publish.yml`
+3. 工作流已开启 `id-token: write`，配置完成后可不依赖 `NPM_TOKEN`。
+
+本地手动发布：
+
 ```bash
 npm login
 npm publish --access public
