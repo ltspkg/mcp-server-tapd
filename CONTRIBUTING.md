@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢关注 `@ltspkg/mcp-server-tapd`。欢迎提交 issue 和 pull request。
+感谢关注 `@ltspkgs/mcp-server-tapd`。欢迎提交 issue 和 pull request。
 
 ## 开发环境
 

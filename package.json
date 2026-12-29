@@ -1,5 +1,5 @@
 {
-  "name": "@ltspkg/mcp-server-tapd",
+  "name": "@ltspkgs/mcp-server-tapd",
   "version": "1.0.0",
   "description": "TAPD MCP Server for npx / Node.js. Manage stories, bugs, tasks, iterations, and more via the Model Context Protocol.",
   "keywords": [

@@ -1,4 +1,4 @@
-# @ltspkg/mcp-server-tapd
+# @ltspkgs/mcp-server-tapd
 
 TAPD MCP Server 的 TypeScript / Node.js 实现，可通过 `npx` 接入 Cursor、Claude Desktop 等 MCP 客户端。
 
@@ -50,7 +50,7 @@ TAPD 是腾讯敏捷研发管理平台。本服务把需求、缺陷、任务、
   "mcpServers": {
     "mcp-server-tapd": {
       "command": "npx",
-      "args": ["-y", "@ltspkg/mcp-server-tapd"],
+      "args": ["-y", "@ltspkgs/mcp-server-tapd"],
       "env": {
         "TAPD_ACCESS_TOKEN": "your-personal-access-token"
       }
@@ -68,7 +68,7 @@ TAPD 是腾讯敏捷研发管理平台。本服务把需求、缺陷、任务、
   "mcpServers": {
     "mcp-server-tapd": {
       "command": "npx",
-      "args": ["-y", "@ltspkg/mcp-server-tapd"],
+      "args": ["-y", "@ltspkgs/mcp-server-tapd"],
       "env": {
         "TAPD_API_USER": "your-api-user",
         "TAPD_API_PASSWORD": "your-api-password"
@@ -108,7 +108,7 @@ npm run build
 ### Streamable HTTP
 
 ```bash
-npx -y @ltspkg/mcp-server-tapd --mode=streamable-http --host=0.0.0.0 --port=8000 --access-token=YOUR_TOKEN
+npx -y @ltspkgs/mcp-server-tapd --mode=streamable-http --host=0.0.0.0 --port=8000 --access-token=YOUR_TOKEN
 ```
 
 然后在 MCP 客户端中连接：
@@ -131,7 +131,7 @@ npx -y @ltspkg/mcp-server-tapd --mode=streamable-http --host=0.0.0.0 --port=8000
 
 **方式 A：仓库 Secret（首次发布更简单）**
 
-1. 在 npm 创建 Automation Token，并确认账号有 `@ltspkg` 权限。
+1. 在 npm 创建 Automation Token，并确认账号有 `@ltspkgs` 权限。
 2. 打开 GitHub 仓库 `Settings -> Secrets and variables -> Actions`，新增 secret：`NPM_TOKEN`。
 3. 之后每次把版本号改高并推送到 `main`，就会自动发布。
 
@@ -151,7 +151,7 @@ npm login
 npm publish --access public
 ```
 
-作用域包 `@ltspkg/mcp-server-tapd` 需要对应 npm 组织权限。
+作用域包 `@ltspkgs/mcp-server-tapd` 需要对应 npm 组织权限。
 
 ## 工具列表
 
