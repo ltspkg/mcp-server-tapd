@@ -1,0 +1,61 @@
+{
+  "name": "@ltspkg/mcp-server-tapd",
+  "version": "1.0.0",
+  "description": "TAPD MCP Server for npx / Node.js. Manage stories, bugs, tasks, iterations, and more via the Model Context Protocol.",
+  "keywords": [
+    "mcp",
+    "tapd",
+    "model-context-protocol",
+    "npx"
+  ],
+  "homepage": "https://github.com/ltspkg/mcp-server-tapd#readme",
+  "bugs": {
+    "url": "https://github.com/ltspkg/mcp-server-tapd/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ltspkg/mcp-server-tapd.git"
+  },
+  "license": "MIT",
+  "author": "chunsen",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "mcp-server-tapd": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm test && npm run build",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.3",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "dotenv": "^18.0.10",
+    "marked": "^18.4.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

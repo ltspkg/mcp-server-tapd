@@ -1,0 +1,6 @@
+src/
+tsconfig.json
+.env
+.env.*
+*.tgz
+.gitignore

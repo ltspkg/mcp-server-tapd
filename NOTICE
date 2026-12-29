@@ -1,0 +1,7 @@
+This project is a TypeScript / Node.js port of the TAPD MCP Server.
+
+Original Python implementation:
+https://cnb.cool/tapd.cn/skills/mcp-server-tapd
+
+TAPD is a product of Tencent. This repository is an independent open-source
+package for calling TAPD Open APIs through the Model Context Protocol.
